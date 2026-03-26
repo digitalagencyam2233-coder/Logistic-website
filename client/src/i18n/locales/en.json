@@ -1,0 +1,442 @@
+{
+  "nav": {
+    "home": "Home",
+    "drivers": "Drivers",
+    "marketplace": "Marketplace",
+    "services": "Services",
+    "about": "Team",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "sell": "Sell Products "
+    
+  },
+  "hero": {
+    "title": "Global Logistics Solutions",
+    "subtitle": "Professional cargo transportation services worldwide. Fast, reliable, and secure logistics for your business.",
+    "cta": "Get Quote",
+    "learnMore": "Learn More"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive logistics solutions for all your transportation needs",
+    "air": {
+      "title": "Air Freight",
+      "description": "Fast and reliable air transportation services for time-sensitive cargo",
+      "features": [
+        "Express delivery worldwide",
+        "Temperature-controlled cargo",
+        "Dangerous goods handling",
+        "Real-time tracking",
+        "Customs clearance",
+        "Door-to-door service"
+      ]
+    },
+    "land": {
+      "title": "Land Transportation",
+      "description": "Efficient road and rail transportation across continents",
+      "features": [
+        "Full truckload (FTL)",
+        "Less than truckload (LTL)",
+        "Rail transportation",
+        "Cross-border shipping",
+        "Warehousing services",
+        "Last-mile delivery"
+      ]
+    },
+    "sea": {
+      "title": "Sea Freight",
+      "description": "Cost-effective ocean freight for large shipments and bulk cargo",
+      "features": [
+        "FCL (Full Container Load)",
+        "LCL (Less than Container Load)",
+        "Bulk cargo shipping",
+        "Project cargo",
+        "Port-to-port service",
+        "Container tracking"
+      ]
+    }
+  },
+  "about": {
+    "Our Team": "Our Team",
+    "founder": "FOUNDER",
+    "Bob-Brown": "Bob Brown",
+    "Founder-CEO": "Founder & CEO",
+    "text":"Bob Brown leads the company’s vision and strategic direction in the logistics sector. He focuses on operational excellence, long-term growth, and building reliable logistics solutions for partners and clients",
+   
+    "directors": "DIRECTORS",
+    "John-Grant": "John Grant",
+    "Director-of-Operations": "Director of Operations",
+    "text-2": "John Grant manages daily logistics operations, ensuring efficiency, accuracy, and timely delivery across all processes.",
+
+    "Alex-Smith": "Alex Smith",
+    "Director-of-Strategy": "Director of Strategy",
+    "text-3": "Alex Smith oversees strategic planning and business development, supporting sustainable growth in logistics services.",
+
+    "managers": "MANAGERS",
+    "see": "See All",
+    "Adam-Jonson": "Adam Jonson",
+    "Logistics-Manager": "Logistics Manager",
+    "text-4": "Responsible for coordinating shipments, schedules, and operational workflows.",
+
+    "Games-Larson": "Games Larson",
+    "Technical-Operations-Manager": "Technical Operations Manager",
+    "text-5": "Oversees logistics systems, tracking technologies, and operational reliability.",
+
+    "Irma-Maxwell": "Irma Maxwell",
+    "HR-Manager": "HR Manager",
+    "text-6": "Manages recruitment, staff development, and compliance within the logistics workforce.",
+
+    "Paul-Perry": "Paul Perry",
+    "Finance-Manager": "Finance Manager",
+    "text-7": "Responsible for budgeting, financial planning, and cost control of logistics operations.",
+
+    "Ann-Richmond": "Ann Richmond",
+    "Marketing-Manager": "Marketing Manager",
+    "text-8": "Leads corporate communications and marketing activities within the logistics market.",
+
+    "Loo-Scavo": "Loo-Scavo",
+    "Client-Relations-Manager": "Clinet Relations Manager",
+    "text-9": "Manages client communication and ensures high-quality logistics service delivery."    
+  },
+
+
+  "managers": {
+    "Our Team": "Our Team",
+    "founder": "FOUNDER",
+    "Bob-Brown": "Bob Brown",
+    "Founder-CEO": "Founder & CEO",
+    "text":"Bob Brown leads the company’s vision and strategic direction in the logistics sector. He focuses on operational excellence, long-term growth, and building reliable logistics solutions for partners and clients",
+   
+    "directors": "DIRECTORS",
+    "John-Grant": "John Grant",
+    "Director-of-Operations": "Director of Operations",
+    "text-2": "John Grant manages daily logistics operations, ensuring efficiency, accuracy, and timely delivery across all processes.",
+
+    "Alex-Smith": "Alex Smith",
+    "Director-of-Strategy": "Director of Strategy",
+    "text-3": "Alex Smith oversees strategic planning and business development, supporting sustainable growth in logistics services.",
+
+    "managers": "MANAGERS",
+    "see": "See All",
+    "Adam-Jonson": "Adam Jonson",
+    "Logistics-Manager": "Logistics Manager",
+    "text-4": "Responsible for coordinating shipments, schedules, and operational workflows.",
+
+    "Games-Larson": "Games Larson",
+    "Technical-Operations-Manager": "Technical Operations Manager",
+    "text-5": "Oversees logistics systems, tracking technologies, and operational reliability.",
+
+    "Irma-Maxwell": "Irma Maxwell",
+    "HR-Manager": "HR Manager",
+    "text-6": "Manages recruitment, staff development, and compliance within the logistics workforce.",
+
+    "Paul-Perry": "Paul Perry",
+    "Finance-Manager": "Finance Manager",
+    "text-7": "Responsible for budgeting, financial planning, and cost control of logistics operations.",
+
+    "Ann-Richmond": "Ann Richmond",
+    "Marketing-Manager": "Marketing Manager",
+    "text-8": "Leads corporate communications and marketing activities within the logistics market.",
+
+
+
+    "Loo-Scavo": "Loo-Scavo",
+    "Client-Relations-Manager": "Clinet Relations Manager",
+    "text-9": "Manages client communication and ensures high-quality logistics service delivery.",
+
+    "Michael-Turner": "Michael Turner",
+    "Supply-Chain": "Supply Chain Performance Manager",
+    "text-10": "Michael coordinates end-to-end supply chain activities, optimizing efficiency, inventory flow, and supplier collaboration.",
+
+    "Sophia-Clark": "Sophia Clark",
+    "Project-Delivery-Manager": "Project-Delivery-Manager",
+    "text-11": "Sophia oversees logistics projects, ensuring timely execution, resource coordination, and alignment with operational goals.",
+
+    "Daniel-Brooks": "Daniel Brooks",
+    "Warehouse-Operations-Manager": "Warehouse Operations Manager",
+    "text-12": "Daniel manages warehouse processes, inventory control, and safety standards to ensure accurate and secure storage operations.",
+
+    "Emma-Wilson": "Emma Wilson",
+    "Quality-Assurance-Manager": "Quality Assurance Manager",
+    "text-13": "Emma monitors service quality, implements performance standards, and drives continuous improvement across logistics processes.",
+
+    "Robert-King": "Robert King",
+    "Fleet-Transport-Manager": "Fleet & Transport Manager",
+    "text-14": "Robert oversees fleet management, route planning, and vehicle maintenance to ensure safe and efficient transportation."
+
+
+
+
+
+
+  },
+
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch for your logistics needs",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "company": "Company (Optional)",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "forgotPassword": "Forgot Password?",
+      "noAccount": "Don't have an account?",
+      "register": "Register"
+    },
+    "register": {
+      "title": "Register",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company (Optional)",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "language": "Preferred Language",
+      "userType": "User Type",
+      "buyer": "Buyer",
+      "seller": "Seller",
+      "submit": "Register",
+      "hasAccount": "Already have an account?",
+      "login": "Login"
+    }
+  },
+  "quote": {
+    "title": "Get a Quote",
+    "subtitle": "Request a customized quote for your shipment",
+    "form": {
+      "serviceType": "Service Type",
+      "origin": "Origin",
+      "destination": "Destination",
+      "cargoType": "Cargo Type",
+      "weight": "Weight (kg)",
+      "dimensions": "Dimensions (LxWxH cm)",
+      "specialRequirements": "Special Requirements",
+      "submit": "Request Quote"
+    }
+  },
+  "footer": {
+    "description": "Professional logistics solutions for global businesses. Fast, reliable, and secure transportation services.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 Logistick. All rights reserved."
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}}!",
+    "registeredAs": "You are registered as a {{type}}",
+    "buyer": {
+      "myOrders": "My Orders",
+      "activeShipments": "Active shipments",
+      "inTransit": "In Transit",
+      "currentDeliveries": "Current deliveries",
+      "totalSpent": "Total Spent",
+      "thisMonth": "This month",
+      "recentShipments": "Recent Shipments",
+      "tracking": "Tracking: #{{tracking}}",
+      "eta": "ETA: {{days}} days"
+    },
+    "seller": {
+      "productsListed": "Products Listed",
+      "activeListings": "Active listings",
+      "sales": "Sales",
+      "customers": "Customers",
+      "totalCustomers": "Total customers",
+      "recentOrders": "Recent Orders"
+    },
+    "quickActions": "Quick Actions",
+    "newShipment": "New Shipment",
+    "viewReports": "View Reports",
+    "schedulePickup": "Schedule Pickup",
+    "settings": "Settings"
+  },
+  "features": {
+    "title": "Why Choose Logistick?",
+    "subtitle": "We provide comprehensive logistics solutions with unmatched reliability and customer service.",
+    "globalNetwork": "Global Network",
+    "globalNetworkDesc": "Worldwide coverage with local expertise",
+    "support24": "24/7 Support",
+    "support24Desc": "Round-the-clock customer service",
+    "secureSafe": "Secure & Safe",
+    "secureSafeDesc": "Full insurance and tracking coverage",
+    "expertTeam": "Expert Team",
+    "expertTeamDesc": "Experienced logistics professionals"
+  },
+  "cta": {
+    "title": "Ready to Ship Your Cargo?",
+    "subtitle": "Get a free quote and start your logistics journey with our expert team.",
+    "getQuote": "Get Free Quote",
+    "contactUs": "Contact Us"
+  },
+  "aboutSection": {
+    "checkmarks": {
+      "globalNetwork": "Global network with local expertise",
+      "support24": "24/7 customer support",
+      "realTimeTracking": "Real-time tracking and monitoring",
+      "customsClearance": "Customs clearance assistance"
+    },
+    "getStarted": {
+      "title": "Get Started Today",
+      "globalCoverage": "Global coverage in 150+ countries",
+      "support24": "24/7 customer support",
+      "instantQuotes": "Instant quote requests"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "submit": "Submit",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "marketplace": {
+    "title": "Marketplace",
+    "subtitle": "Discover products from around the world with our trusted logistics network",
+    "searchPlaceholder": "Search for products...",
+    "allCategories": "All Categories",
+    "sortBy": "Sort by:",
+    "popularity": "Popularity",
+    "nameAsc": "Name: A to Z",
+    "moreProducts": "+{{count}} more products",
+    "browseProducts": "Browse Products",
+    "whyChoose": "Why Choose Our Marketplace?",
+    "whyChooseDesc": "Seamless logistics integration for all your buying and selling needs",
+    "globalShipping": "Global Shipping",
+    "globalShippingDesc": "Ship products worldwide with our trusted logistics network",
+    "securePackaging": "Secure Packaging",
+    "securePackagingDesc": "Professional packaging and handling for all product types",
+    "worldwideReach": "Worldwide Reach",
+    "worldwideReachDesc": "Access products and buyers from around the globe",
+    "categories": {
+      "tech": "Tech and Electronics",
+      "industrial": "Industrial & Mechanical Equipment",
+      "furniture": "Furniture & Interior Products",
+      "jewelry": "Jewelry, Watches & Luxury Goods",
+      "automotive": "Cars & Spare Parts",
+      "fashion": "Clothing, Shoes & Textiles",
+      "medical": "Medical & Pharmaceutical Products",
+      "tools": "Household & Power Tools"
+    },
+    "products": {
+      "laptops": "Laptops & Computers",
+      "phones": "Mobile Phones & Tablets",
+      "headphones": "Headphones & Audio",
+      "watches": "Smart Watches",
+      "bluetooth": "Bluetooth Devices",
+      "batteries": "Power Packs & Batteries",
+      "electrical": "Electrical Machines",
+      "generators": "Generators & Engines",
+      "manufacturing": "Manufacturing Machines",
+      "laser": "Laser Cutting Machines",
+      "construction": "Construction Equipment",
+      "factory": "Factory Equipment",
+      "homeFurniture": "Home & Office Furniture",
+      "lighting": "Lighting Systems",
+      "led": "LED Spotlights",
+      "lampshades": "Lampshades",
+      "decorative": "Decorative Design",
+      "jewelryDiamonds": "Jewelry & Diamonds",
+      "luxuryWatches": "Luxury Watches",
+      "preciousAccessories": "Precious Accessories",
+      "limitedEdition": "Limited Edition Items",
+      "newUsedCars": "New & Used Cars",
+      "engines": "Engines & Components",
+      "wheels": "Wheels & Parts",
+      "motorcycles": "Motorcycles",
+      "electricScooters": "Electric Scooters",
+      "fashionProducts": "Fashion Products",
+      "brandedClothing": "Branded Clothing",
+      "shoes": "Shoes & Footwear",
+      "bags": "Bags & Accessories",
+      "medicines": "Medicines",
+      "medicalDevices": "Medical Devices",
+      "labEquipment": "Laboratory Equipment",
+      "vitamins": "Vitamins",
+      "medicalPlastics": "Medical Plastics",
+      "protectiveEquipment": "Protective Equipment",
+      "drills": "Drills & Screwdrivers",
+      "powerTools": "Power Tools",
+      "industrialTools": "Industrial Tools",
+      "handTools": "Hand Tools"
+    }
+  },
+  "drivers": {
+    "title": "Find Drivers",
+    "subtitle": "Connect with professional drivers for your logistics needs",
+    "searchPlaceholder": "Search name, city, country",
+    "allVehicleTypes": "All Vehicle Types",
+    "allTruckTypes": "All Truck Types",
+    "allCities": "All Cities",
+    "capacity": "Capacity",
+    "maxDistance": "Max",
+    "payPerKm": "Pay",
+    "languages": "Lang",
+    "minTonsPlaceholder": "Min tons",
+    "minKmPlaceholder": "Min km",
+    "maxPayPlaceholder": "Max $/km",
+    "view": "View",
+    "trips": "trips",
+    "rating": "Rating",
+    "location": "Location",
+    "vehicleType": "Vehicle Type",
+    "truckType": "Truck Type",
+    "ton": "t",
+    "km": "km",
+    "noDriversFound": "No drivers found matching your criteria"
+  },
+  "chatbot": {
+    "openChat": "Open chat",
+    "closeChat": "Close chat",
+    "send": "Send message",
+    "online": "Online",
+    "welcome": "Hello! 👋 I'm here to help you with any questions about Logistick's logistics services. How can I assist you today?",
+    "placeholder": "Type your message...",
+    "language": "en",
+    "responses": {
+      "shipping": "We offer comprehensive shipping services worldwide including air freight, sea freight, and land transportation. Our services cover 150+ countries with reliable delivery options.",
+      "delivery": "Delivery times vary depending on the service type and destination:\n• Air freight: 3-7 days\n• Sea freight: 15-30 days\n• Land transport: 5-14 days\n\nWould you like to get a custom quote for your shipment?",
+      "tracking": "Yes! All shipments include real-time tracking. You'll receive a tracking number that you can use to monitor your shipment's progress 24/7 on our website.",
+      "quote": "I can help you get a quote! Please visit our Quote page or contact us directly. You can also provide me with details about:\n• Origin and destination\n• Weight and dimensions\n• Type of cargo\n• Preferred service type",
+      "price": "Our pricing is competitive and depends on several factors:\n• Shipping method (air, sea, or land)\n• Distance and destination\n• Weight and dimensions\n• Type of cargo\n\nFor an accurate quote, please visit our Quote page or contact our sales team.",
+      "cost": "The cost varies based on your specific needs. Factors include shipping method, distance, cargo type, and weight. Visit our Quote page for a personalized estimate, or I can connect you with our team for a detailed consultation.",
+      "service": "We offer a full range of logistics services:\n🚚 Land Transportation\n✈️ Air Freight\n🚢 Sea Freight\n📦 Warehousing\n📋 Customs Clearance\n\nWhich service are you interested in?",
+      "help": "I'm here to help! I can assist with:\n• Shipping options and services\n• Tracking shipments\n• Getting quotes\n• General logistics questions\n\nWhat would you like to know?",
+      "contact": "You can reach us through:\n📞 Phone: Check our Contact page\n📧 Email: Available on our Contact page\n🌐 Website: Logistick.com\n\nOr visit our Contact page for more details!",
+      "location": "We operate globally with services in 150+ countries. Our main offices are located in multiple strategic locations worldwide to serve you better.",
+      "time": "Our customer support is available 24/7! For shipping times:\n• Air: 3-7 days\n• Sea: 15-30 days\n• Land: 5-14 days\n\nThese are estimates and may vary based on destination and customs clearance.",
+      "payment": "We accept various payment methods including credit cards, bank transfers, and other secure payment options. Payment terms can be discussed with our team when you place an order.",
+      "default": "Thank you for your question! I can help you with information about our shipping services, tracking, quotes, and more. Could you provide more details about what you need? You can also visit our Services page or Contact us directly for specialized assistance."
+    }
+  }
+} 
